@@ -6,6 +6,8 @@ It was originally part of the game [*Empires of Steel* (EOS)](http://www.empires
 
 ###Contents:###
 
+[OtherPage]()
+
 Go to section
 * [Hello](#hello)
 * [Hello World](#hello-world)
@@ -58,11 +60,3 @@ This source code is available under the MIT License, which is a permissive open-
 
 
 ### 2. Introduction
-
-#### What can I use the EOSAI library for?
-
-The expected use of this project include:
-
-* Using this AI in (commercial or non-commercial) strategy games
-* Developing/Improving AI for the game Empires of Steel
-* Providing an example AI for the purpose of teaching developers about writing AI
