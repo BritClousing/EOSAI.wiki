@@ -4,6 +4,11 @@ Welcome to the EOSAI wiki!
 
 3456 [Addition](#test)
 
+Go to section
+* [Hello](#hello)  
+* [Hello World](#hello-world)
+* [Another section](#new-section)    <-- it's called 'Another section' in this list but refers to 'New section'
+
 1
 
 2
@@ -40,3 +45,6 @@ Welcome to the EOSAI wiki!
 
 #Test
 
+## Hello
+### Hello World
+## New section
