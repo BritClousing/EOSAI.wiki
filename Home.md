@@ -6,7 +6,7 @@ It was originally part of the game [*Empires of Steel* (EOS)](http://www.empires
 
 ###Contents:###
 
-[OtherPage]()
+[OtherPage](OtherPage)
 
 Go to section
 * [Hello](#hello)
