@@ -2,7 +2,7 @@ Welcome to the EOSAI wiki!
 [OtherPage](OtherPage)
 [OtherPage]
 
-3456 [Addition](#test)
+3456 [Test](#test)
 
 Go to section
 * [Hello](#hello)  
