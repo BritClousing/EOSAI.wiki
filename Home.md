@@ -49,7 +49,7 @@ Go to section
 
 ### Legal
 
-This source code is available under the MIT License, which is a permissive open-source license.
+This source code is available under the
 
 
 # Test
