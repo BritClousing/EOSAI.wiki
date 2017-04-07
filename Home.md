@@ -16,7 +16,7 @@ It was originally part of the game [*Empires of Steel* (EOS)](http://www.empires
 	* Compiling EOSAI
 4. [Compiling EOSAI](#compiling-eosai)
 5. [Debugging EOSAI](#debugging-eosai)
-6. [For Game Developers / Using the Library in a Game](#for-game-developers-/-using-the-library-in-a-game)
+6. [For Game Developers / Using the Library in a Game](#for-game-developers--using-eosai-in-a-game)
 	* Communicating to/from the library
 7. For AI Developers / Improving the Library
 8. [EOSAI Concepts](#eosai-concepts)
@@ -131,7 +131,7 @@ If things aren't working when you try to debug, you'll have to double-check to m
 
 (TODO: Make sure the project includes EOS-EOSAI.exe and associated files are included.)
 
-## For Game Developers / Using the Library in a Game
+## For Game Developers / Using EOSAI in a Game
 
 ### Libraries: ###
 
