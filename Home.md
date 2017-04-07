@@ -46,7 +46,7 @@ It was originally part of the game [*Empires of Steel* (EOS)](http://www.empires
 This source code is available under the MIT License, which is a permissive open-source license.
 
 
-## 2. Introduction
+## Introduction
 
 ### What can I use the EOSAI library for?
 
@@ -77,7 +77,7 @@ EOSAI is *not* built for real-time strategy games. The AI takes some time to "th
 EOSAI is also not built for games like chess where where one "unit" is moved per turn.
 
 
-## 3. Overview of EOSAI
+## Overview of EOSAI
 
 EOSAI gets compiled into a dll ("EOSAI.dll").  The dll is dynamically linked to the game.
 
@@ -95,7 +95,7 @@ EOSAI gets compiled into a dll ("EOSAI.dll").  The dll is dynamically linked to 
 
 ![](http://i.imgur.com/54rGRC8.png)
 
-## 4. Compiling EOSAI
+## Compiling EOSAI
 
 ### Compiling EOSAI
 
@@ -118,7 +118,7 @@ It needs to be placed in a directory adjacent to the EOSAI base directory. Examp
 
 Open EOSAI.sln in VisualStudio, and compile it.
 
-## 5. Debugging EOSAI
+## Debugging EOSAI
 
 The project includes a copy of EOS-EOSAI.exe, which you can use as a test-bed. EOS-EOSAI.exe is a copy of the game "Empires of Steel". If you build a debug copy of EOSAI, you can step through the EOSAI code in the debugger - just press the "debug" button in Visual Studio).
 
@@ -131,7 +131,7 @@ If things aren't working when you try to debug, you'll have to double-check to m
 
 (TODO: Make sure the project includes EOS-EOSAI.exe and associated files are included.)
 
-## 6. For Game Developers / Using the Library in a Game
+## For Game Developers / Using the Library in a Game
 
 ### Libraries: ###
 
@@ -191,11 +191,11 @@ If the game allowed for unique types of agreements (like "research agreements"),
 
 ..
 
-## 7. For AI Developers / Improving the Library
+## For AI Developers / Improving the Library
 
-## 8. EOSAI Concepts
+## EOSAI Concepts
 
-## 9. EOSAI Viewer Application
+## EOSAI Viewer Application
 
 The EOSAIViewer Application gives developers a good high-level view of what the AI is doing and why. It's at the beginning stages of development.
 
@@ -209,7 +209,7 @@ TODO: Details on the version of QT to use.
 
 Nothing to see here yet.
 
-## 10. Glossary
+## Glossary
 
 Poi - An acronym for point of interest. It's the base class for all objects on the map which have a defined place on the map. Examples: a mountain, a city, a military unit.
 
