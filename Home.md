@@ -37,8 +37,8 @@ It was originally part of the game [*Empires of Steel* (EOS)](http://www.empires
 	* Trade
 		* Communication Style
 9. [EOSAI Viewer Application](#eosai-viewer-application)
-	1. Building the Viewer
-	2. Using the Viewer
+	* Building the Viewer
+	* Using the Viewer
 10. [Glossary](#glossary)
 
 ## Legal
