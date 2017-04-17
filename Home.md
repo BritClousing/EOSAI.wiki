@@ -24,14 +24,8 @@ It was originally part of the game [*Empires of Steel* (EOS)](http://www.empires
 	* [Map System](map-system)
 	* Combat Calculations
 	* Build Management
-	* Tech Research
-	* Foreign Relations
-		* Historical Events and Opinion
-		* War, Peace, Alliances (current + planning)
-		* SATE score
-		* Resigning
-		* Trade and Negotiation
-		* Player Communication
+	* Technology Research
+	* [Foreign Relations](foreign-relations)
 9. [EOSAI Viewer Application](#eosai-viewer-application)
 	1. Building the Viewer
 	2. Using the Viewer
@@ -248,5 +242,3 @@ Nothing to see here yet.
 Poi - An acronym for point of interest. It's the base class for all objects on the map which have a defined place on the map. Examples: a mountain, a city, a military unit.
 
 SATE Score - An acronym for Self, Ally, Teammate, Enemy. It's a way of calculating a nation's situation. A powerful nation + lots of powerful allies + no enemies results in a high SATE score. A weak nation + no allies + powerful enemies results in a negative SATE score.
-
-[OtherPage](OtherPage)
