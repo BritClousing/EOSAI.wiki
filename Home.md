@@ -12,8 +12,12 @@ It was originally part of the game [*Empires of Steel* (EOS)](http://www.empires
 	* What Platform does EOSAI work on?
 	* What kinds of strategy games does EOSAI work for?
 3. [Overview of EOSAI](#overview-of-eosai)
-	* Parts of the EOSAI library
-	* Compiling EOSAI
+	* Parts of the EOSAI Project
+		* EOSAI Source Code
+		* EOS.exe (copy of the game Empires of Steel for testing purposes)
+		* EOSAIInterface Sample
+		* EOSAIViewer (not completed)
+		* Unit Tests (not created)
 4. [Compiling EOSAI](#compiling-eosai)
 5. [Debugging EOSAI](#debugging-eosai)
 6. [For Game Developers / Using the Library in a Game](#for-game-developers--using-eosai-in-a-game)
@@ -21,11 +25,17 @@ It was originally part of the game [*Empires of Steel* (EOS)](http://www.empires
 7. [For AI Developers / Improving the Library](#for-ai-developers--improving-the-library)
 8. EOSAI Components
 	* EOSAI Timeline (Pre, Post, Messaging)
+	* Personality
+	* Strategic AI
+	* [Foreign Relations](foreign-relations)
+	* Tactical AI
+		* Stationary Unit Placement
 	* [Map System](map-system)
 	* Combat Calculations
 	* Build Management
 	* Technology Research
-	* [Foreign Relations](foreign-relations)
+	* Trade
+		* Communication Style
 9. [EOSAI Viewer Application](#eosai-viewer-application)
 	1. Building the Viewer
 	2. Using the Viewer
@@ -195,7 +205,7 @@ Components that are already well-developed (read: the system works pretty well, 
 	* Classes involved in this: See the "Spatial Maps" folder.
 * **Tactical AI** - The AI plans it's attacks. Specifically, it considers a variety of options, comes up with a score for these options (including taking account of how quickly he can get units to the location, and whether he has enough military power to capture the target), and chooses the best option(s).
 	* Classes involved in this: See the "Tactical AI" folder.
-* **War/Peace Strategy** (deciding who/when to attack, who to make peace with, trying to get other players to join in war against a common enemy). The AI could do a lot better with trying to "seduce" players into alliances. For example, the AI could decide that he needs other players to form an alliance against the strongest player in the game. The AI needs to actually take steps to make that alliance happen.
+* **Strategic AI** (War/Peace Strategy; deciding who/when to attack, who to make peace with, trying to get other players to join in war against a common enemy). The AI could do a lot better with trying to "seduce" players into alliances. For example, the AI could decide that he needs other players to form an alliance against the strongest player in the game. The AI needs to actually take steps to make that alliance happen.
 	* Classes involved in this: 
 	See the "Foreign Relations" and "Strategic AI" and "Tactical AI/Summary" folders
 	EOSAIGlobalForeignRelations.h/cpp
