@@ -15,7 +15,7 @@ It was originally part of the game [*Empires of Steel* (EOS)](http://www.empires
 	* Parts of the EOSAI Project
 		* EOSAI Source Code
 		* EOS.exe (copy of the game Empires of Steel for testing purposes)
-		* EOSAIInterface Sample
+		* EOSAIInterface Sample (for Game Developers)
 		* EOSAIViewer (not completed)
 		* Unit Tests (not created)
 4. [Compiling EOSAI](#compiling-eosai)
