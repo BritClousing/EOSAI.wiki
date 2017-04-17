@@ -19,7 +19,7 @@ It was originally part of the game [*Empires of Steel* (EOS)](http://www.empires
 6. [For Game Developers / Using the Library in a Game](#for-game-developers--using-eosai-in-a-game)
 	* Communicating to/from the library
 7. [For AI Developers / Improving the Library](#for-ai-developers--improving-the-library)
-8. [EOSAI Concepts](#eosai-concepts)
+8. EOSAI Components
 	* EOSAI Timeline (Pre, Post, Messaging)
 	* [Map System](map-system)
 	* Combat Calculations
@@ -218,8 +218,6 @@ Components that work, but there's plenty of room for improvement:
 Do not work on this right now:
 
 * **EOSAIViewer** - The idea behind the Viewer is to allow developers to get a high-level view of what/why the AI is doing. This is important for debugging. (I need to do some high-level design of this.)
-
-## EOSAI Concepts
 
 ## EOSAI Viewer Application
 
