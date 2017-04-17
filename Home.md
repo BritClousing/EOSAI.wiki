@@ -1,5 +1,3 @@
-# EOSAI #
-
 EOSAI is an artificial intelligence system for strategy games. 
 
 It was originally part of the game [*Empires of Steel* (EOS)](http://www.empiresofsteel.com), but the code is being generalized for use in other strategy games.
