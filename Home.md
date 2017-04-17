@@ -23,8 +23,8 @@ It was originally part of the game [*Empires of Steel* (EOS)](http://www.empires
 6. [For Game Developers / Using the Library in a Game](#for-game-developers--using-eosai-in-a-game)
 	* Communicating to/from the library
 7. [For AI Developers / Improving the Library](#for-ai-developers--improving-the-library)
-8. EOSAI Components
-	* EOSAI Timeline (Pre, Post, Messaging)
+8. AI Components
+	* AI Timeline (Pre, Post, Messaging)
 	* Personality
 	* Strategic AI
 	* [Foreign Relations](foreign-relations)
