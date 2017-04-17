@@ -1,6 +1,6 @@
 ## Contents
 
-* [Introduction](introduction)
+* [Introduction](#introduction)
 * Structure of the Map
 	* AIRegions
 	* MultiRegions
@@ -8,7 +8,7 @@
 * Pathfinding
 * Heat Map for Movement
 * Movement maps for various move types
-* [Creating the EOSAI Interface (For Game Developers)](creating-the-eosai-interface-for-game-developers)
+* [Creating the EOSAI Interface (For Game Developers)](#creating-the-eosai-interface-for-game-developers)
 
 ## Introduction
 
