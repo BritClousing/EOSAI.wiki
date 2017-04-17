@@ -23,11 +23,7 @@ It was originally part of the game [*Empires of Steel* (EOS)](http://www.empires
 7. [For AI Developers / Improving the Library](#for-ai-developers--improving-the-library)
 8. [EOSAI Concepts](#eosai-concepts)
 	* EOSAI Timeline (Pre, Post, Messaging)
-	* Map
-		* Pathfinding
-		* Heat Map for movement
-		* Movement maps for various move types
-		* Object Types (Poi, Units, Cities, Resources)
+	* [Map System](map-system)
 	* Combat Calculations
 	* Build Management
 	* Tech Research
