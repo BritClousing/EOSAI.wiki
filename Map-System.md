@@ -1,4 +1,15 @@
-### Introduction ###
+## Contents
+
+* Structure of the Map
+	* AIRegions
+	* MultiRegions
+	* Map Objects (Units, Cities, Resources)
+* Pathfinding
+* Heat Map for Movement
+* Movement maps for various move types
+
+
+## Introduction
 
 The Maps system is used for pathfinding and also for figuring out which areas are vulnerable.
 
