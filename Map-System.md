@@ -28,7 +28,7 @@ Region Evaluation
 
 The map system is used to figure out what regions are vulnerable (this means identifying regions controlled by the AI that are vulnerable to invasion, and identifying enemy-controlled regions that are vulnerable to AI invasion).
 
-#### Creating the EOSAI Interface (For Game Developers) ####
+## Creating the EOSAI Interface (For Game Developers) ##
 
 The EOSAIInterface class must convert the game map into an AIRegion map. An AIRegion is a small section of the map (note: the sections shouldn't be too small or too big, more on that later).
 
