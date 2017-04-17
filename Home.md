@@ -12,11 +12,11 @@ It was originally part of the game [*Empires of Steel* (EOS)](http://www.empires
 	* What Platform does EOSAI work on?
 	* What kinds of strategy games does EOSAI work for?
 3. [Parts of the EOSAI Project](#parts-of-the-eosai-project)
-		* EOSAI Source Code
-		* EOS.exe (copy of the game Empires of Steel for testing purposes)
-		* EOSAIInterface Sample (for Game Developers)
-		* EOSAIViewer (not completed)
-		* Unit Tests (not created)
+	* EOSAI Source Code
+	* EOS.exe (copy of the game Empires of Steel for testing purposes)
+	* EOSAIInterface Sample (for Game Developers)
+	* EOSAIViewer (not completed)
+	* Unit Tests (not created)
 4. [Compiling EOSAI](#compiling-eosai)
 5. [Debugging EOSAI](#debugging-eosai)
 6. [For Game Developers / Using the Library in a Game](#for-game-developers--using-eosai-in-a-game)
