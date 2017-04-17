@@ -1,5 +1,3 @@
-##Map System##
-
 ### Introduction ###
 
 The Maps system is used for pathfinding and also for figuring out which areas are vulnerable.
