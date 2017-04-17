@@ -1,3 +1,5 @@
+## Contents
+
 * Historical Events and Opinion
 * War, Peace, Alliances (current + planning)
 * SATE score
