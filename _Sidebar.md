@@ -1,4 +1,4 @@
-[Main](main)
+[Home](home)
 
-[Map System](map-system)
-[Foreign Relations](foreign-relations)
+*[Map System](map-system)
+*[Foreign Relations](foreign-relations)
