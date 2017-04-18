@@ -2,6 +2,7 @@
 
 --------
 ### AI Components:
+* AIPlayer
 * Strategic AI
 * Tactical AI
 	* Stationary Unit Placement
