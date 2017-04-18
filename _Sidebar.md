@@ -1,5 +1,5 @@
 [Home](home)
-----
+--------
 AI Components:
 * Strategic AI  
 * Tactical AI  
@@ -10,5 +10,5 @@ AI Components:
 	* Communication Style
 * Technology Research
 * Build Manager
-----
+--------
 EOSAIViewer
