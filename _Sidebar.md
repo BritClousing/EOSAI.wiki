@@ -11,6 +11,3 @@
 	* Communication Style
 * Technology Research
 * Build Manager
-
---------
-EOSAIViewer
