@@ -2,9 +2,7 @@
 
 * [Introduction](#introduction)
 * Structure of the Map
-	* AIRegions
-	* MultiRegions
-	* Map Objects (Units, Cities, Resources)
+	* AIRegions, MultiRegions, Geos, and Map Objects (Units, Cities, Resources)
 * Pathfinding
 * Heat Map for Movement
 * Movement maps for various move types
@@ -24,13 +22,13 @@ The map system is used to figure out what regions are vulnerable (this means ide
 
 ## Structure of the Map
 
-**AIRegions, MultiRegions, and MapObjects**
+**AIRegions** The entire map is split-up into territories. Each territory is called an "AIRegion". The AI uses information about these AIRegions (which regions are adjacent to each other, how much distance there is from the center of one region to the next) to plan pathway movement. In Empires of Steel, units can move continuously across the map (i.e. there are no grids). When building games, it's not necessary to allow for continuous movement.
 
-The entire map is split-up into territories. Each territory is called an "AIRegion". The AI uses information about these AIRegions (which regions are adjacent to each other, how much distance there is from the center of one region to the next) to plan pathway movement. In Empires of Steel, units can move continuously across the map (i.e. there are no grids). When building games, it's not necessary to allow for continuous movement.
+**MultiRegions** For faster calculations, the AI groups AIRegions together and calls them "MultiRegions". This allows for very fast calculations, which is important since the AI runs lots of hypothetical scenarios.
 
-For faster calculations, the AI groups AIRegions together and calls them "MultiRegions". This allows for very fast calculations, which is important since the AI runs lots of hypothetical scenarios.
+**Geos** The AI groups areas together into "Geos". A "Geo" is a continuous area of land or sea (called LandGeos and WaterGeos). It allows the AI to quickly figure out if, say, a ground unit at location X can move to location Y without a transport.
 
-Map Objects (Units, Cities, Resources) have to be placed on the map. Each MapObject has a defined location - which means it has an x,y location, a single AIRegion, and a single MultiRegion.
+**Map Objects** (Units, Cities, Resources) have to be placed on the map. Each MapObject has a defined location - which means it has an x,y location, a single AIRegion, and a single MultiRegion.
 
 Below is an example of a map.  The left image is the 'normal view' of the map.  The right image shows AIRegions (each differently shaded area is an AIRegion).
 
