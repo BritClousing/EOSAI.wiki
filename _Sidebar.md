@@ -1,4 +1,4 @@
-[Home](home)
+### [Home](home)
 
 --------
 AI Components:
@@ -11,5 +11,6 @@ AI Components:
 	* Communication Style
 * Technology Research
 * Build Manager
+
 --------
 EOSAIViewer
