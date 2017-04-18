@@ -1,4 +1,4 @@
-* [Home](home)
+[Home](home)
 ----
 AI Components:
 * Strategic AI  
@@ -11,4 +11,4 @@ AI Components:
 * Technology Research
 * Build Manager
 ----
-* EOSAIViewer
+EOSAIViewer
