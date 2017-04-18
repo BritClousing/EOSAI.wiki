@@ -1,4 +1,5 @@
 * [Home](home)
+.
 * Strategic AI
 * Tactical AI
 	* Stationary Unit Placement
@@ -8,4 +9,5 @@
 	* Communication Style
 * Technology Research
 * Build Manager
-
+.
+* EOSAIViewer
