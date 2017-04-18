@@ -1,5 +1,4 @@
 * [Home](home)
-
 * Strategic AI
 * Tactical AI
 	* Stationary Unit Placement
