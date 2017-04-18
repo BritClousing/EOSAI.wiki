@@ -2,7 +2,7 @@
 
 > Strategic AI  
 > Tactical AI  
-> . Stationary Unit Placement
+>	Stationary Unit Placement
 > [Map System](map-system)
 * [Foreign Relations](foreign-relations)
 * Trade and Negotiation
