@@ -1,4 +1,4 @@
-* [Home](home)
+> [Home](home)
 
 > Strategic AI  
 > Tactical AI  
