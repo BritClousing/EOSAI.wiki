@@ -28,7 +28,7 @@ The map system is used to figure out what regions are vulnerable (this means ide
 
 The entire map is split-up into territories. Each territory is called an "AIRegion". The AI uses information about these AIRegions (which regions are adjacent to each other, how much distance there is from the center of one region to the next) to plan pathway movement. In Empires of Steel, units can move continuously across the map (i.e. there are no grids). When building games, it's not necessary to allow for continuous movement.
 
-For faster calculations, the AI groups AIRegions together and calls them "MultiRegions". This allows for very fast calculations.
+For faster calculations, the AI groups AIRegions together and calls them "MultiRegions". This allows for very fast calculations, which is important since the AI runs lots of hypothetical scenarios.
 
 Map Objects (Units, Cities, Resources) have to be placed on the map. Each MapObject has a defined location - which means it has an x,y location, a single AIRegion, and a single MultiRegion.
 
