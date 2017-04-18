@@ -12,13 +12,7 @@
 
 ## Introduction
 
-The Maps system is used for pathfinding and also for figuring out which areas are vulnerable.
-
-Below is an example of a map.  The left image is the 'normal view' of the map.  The right image shows AIRegions (each colored area is an AIRegion).
-
-![](http://i.imgur.com/E4MBYXd.png)
-
-EOSAI does two things with the map: pathfinding and identifying vulnerable regions.
+The Maps System is used for pathfinding and identifying which regions are vulnerable.
 
 Pathfinding
 
@@ -27,6 +21,21 @@ The pathfinding system has to take several factors into account when running cal
 Region Evaluation
 
 The map system is used to figure out what regions are vulnerable (this means identifying regions controlled by the AI that are vulnerable to invasion, and identifying enemy-controlled regions that are vulnerable to AI invasion).
+
+## Structure of the Map
+
+**AIRegions, MultiRegions, and MapObjects**
+
+The entire map is split-up into territories. Each territory is called an "AIRegion". The AI uses information about these AIRegions (which regions are adjacent to each other, how much distance there is from the center of one region to the next) to plan pathway movement. In Empires of Steel, units can move continuously across the map (i.e. there are no grids). When building games, it's not necessary to allow for continuous movement.
+
+For faster calculations, the AI groups AIRegions together and calls them "MultiRegions". This allows for very fast calculations.
+
+Map Objects (Units, Cities, Resources) have to be placed on the map. Each MapObject has a defined location - which means it has an x,y location, a single AIRegion, and a single MultiRegion.
+
+Below is an example of a map.  The left image is the 'normal view' of the map.  The right image shows AIRegions (each differently shaded area is an AIRegion).
+
+![](http://i.imgur.com/E4MBYXd.png)
+
 
 ## Creating the EOSAI Interface (For Game Developers) ##
 
