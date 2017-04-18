@@ -1,5 +1,4 @@
 ### [Home](home)
-
 ### AI Components:
 * AIPlayer
 * Strategic AI
