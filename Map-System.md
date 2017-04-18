@@ -22,9 +22,9 @@ The map system is used to figure out what regions are vulnerable (this means ide
 
 ## Structure of the Map
 
-**AIRegions** The entire map is split-up into territories. Each territory is called an "AIRegion". The AI uses information about these AIRegions (which regions are adjacent to each other, how much distance there is from the center of one region to the next) to plan pathway movement. In Empires of Steel, units can move continuously across the map (i.e. there are no grids). When building games, it's not necessary to allow for continuous movement.
+**AIRegions** The entire map is split-up into territories. Each territory is called an "AIRegion". The AI uses information about these AIRegions (which regions are adjacent to each other, how much distance there is from the center of one region to the next) to plan pathway movement. In Empires of Steel, units can move continuously across the map (i.e. there are no grids). When building games, it's not necessary to allow for continuous movement. In small EOS maps, there are about 30x30 AIRegions, for a total of around 900 AIRegions. The largest EOS maps can have around 12,000 AIRegions.
 
-**MultiRegions** For faster calculations, the AI groups AIRegions together and calls them "MultiRegions". This allows for very fast calculations, which is important since the AI runs lots of hypothetical scenarios.
+**MultiRegions** For faster calculations, the AI groups AIRegions together and calls them "MultiRegions". This allows for faster calculations, which is important since the AI runs lots of hypothetical scenarios.
 
 **Geos** The AI groups areas together into "Geos". A "Geo" is a continuous area of land or sea (called LandGeos and WaterGeos). It allows the AI to quickly figure out if, say, a ground unit at location X can move to location Y without a transport.
 
