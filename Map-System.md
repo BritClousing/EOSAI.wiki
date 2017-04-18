@@ -1,7 +1,7 @@
 ## Contents
 
 * [Introduction](#introduction)
-* Structure of the Map
+* [Structure of the Map](#structure-of-the-map)
 	* AIRegions, MultiRegions, Geos, and Map Objects (Units, Cities, Resources)
 * Pathfinding
 * Heat Map for Movement
