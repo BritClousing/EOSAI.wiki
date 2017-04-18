@@ -1,9 +1,9 @@
 > [Home](home)
 
-> Strategic AI  
-> Tactical AI  
->	* Stationary Unit Placement
-> [Map System](map-system)
+* Strategic AI  
+* Tactical AI  
+	* Stationary Unit Placement
+* [Map System](map-system)
 * [Foreign Relations](foreign-relations)
 * Trade and Negotiation
 	* Communication Style
