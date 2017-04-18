@@ -1,4 +1,5 @@
-* [Home](home)
+[Home](home)
+
 --------
 AI Components:
 * Strategic AI  
