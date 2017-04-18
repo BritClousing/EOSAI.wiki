@@ -28,7 +28,7 @@ The map system is used to figure out what regions are vulnerable (this means ide
 
 **Geos** The AI groups areas together into "Geos". A "Geo" is a continuous area of land or sea (called LandGeos and WaterGeos). It allows the AI to quickly figure out if, say, a ground unit at location X can move to location Y without a transport.
 
-**Map Objects** (Units, Cities, Resources) have to be placed on the map. Each MapObject has a defined location - which means it has an x,y location, a single AIRegion, and a single MultiRegion.
+**Map Objects** (Units, Cities, Resources) have to be placed on the map. Each MapObject has a defined location - which means it has an x,y location, a single AIRegion, and a single MultiRegion. Map objects can be items the AI would like to protect (his own cities, resources), units for accomplishing goals, enemy units he'd like to destroy, and valuable enemy objects the AI would like to capture or destroy (e.g. cities).
 
 Below is an example of a map.  The left image is the 'normal view' of the map.  The right image shows AIRegions (each differently shaded area is an AIRegion).
 
