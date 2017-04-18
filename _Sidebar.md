@@ -1,7 +1,7 @@
 ### [Home](home)
 
 --------
-AI Components:
+### AI Components:
 * Strategic AI  
 * Tactical AI  
 	* Stationary Unit Placement
