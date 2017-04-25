@@ -22,6 +22,7 @@ The map system is used to figure out what regions are vulnerable (this means ide
 
 ## Structure of the Map
 
+
 **AIRegions** The entire map is split-up into territories. Each territory is called an "AIRegion". The AI uses information about these AIRegions (which regions are adjacent to each other, how much distance there is from the center of one region to the next) to plan pathway movement. In small EOS maps, there are about 30x30 AIRegions, for a total of around 900 AIRegions. The largest EOS maps can have around 12,000 AIRegions. Each AIRegion is identified by a unique id number, and when the AI plans movement paths for units, it will return a sequence of AIRegion ids.
 
 **MultiRegions** For faster calculations, the AI groups AIRegions together and calls them "MultiRegions". This allows for faster calculations, which is important since the AI runs lots of hypothetical scenarios.
@@ -30,9 +31,23 @@ The map system is used to figure out what regions are vulnerable (this means ide
 
 **Map Objects** (Units, Cities, Resources) have to be placed on the map. Each MapObject has a defined location - which means it has an x,y location, a single AIRegion, and a single MultiRegion. Map objects can be items the AI would like to protect (his own cities, resources), units for accomplishing goals, enemy units he'd like to destroy, and valuable enemy objects the AI would like to capture or destroy (e.g. cities).
 
-Below is an example of a map.  The left image is the 'normal view' of the map.  The right image shows AIRegions (each differently shaded area is an AIRegion).
+The images below show the same map, but different views.
 
-![](http://i.imgur.com/E4MBYXd.png)
+Normal Map View:
+
+![](http://i.imgur.com/7vAx2Cz.png)
+
+AIRegion Map View (each different color is a different AIRegion):
+
+![](http://i.imgur.com/clAAxxJ.png)
+
+MultiRegion Map View (the AI groups AIRegions together for quick calculations):
+
+![](http://i.imgur.com/67GC931.png)
+
+Geos:
+
+![](http://i.imgur.com/HOSDEZL.png)
 
 
 ## Creating the EOSAI Interface (For Game Developers) ##
